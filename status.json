@@ -1,15 +1,8 @@
 {
- "checked_at": "2026-11-30T14:30:01Z",
- "today_kst": "2026-11-30",
- "pending_count": 4,
+ "checked_at": "2026-11-30T17:29:01Z",
+ "today_kst": "2026-12-01",
+ "pending_count": 3,
  "pending": [
-  {
-   "id": "2026-11-30-reel-h31",
-   "title": "릴스 · 본지 제31호 「포도밭을 삼킨 벌레」",
-   "publish_on": "2026-11-30",
-   "type": "reel",
-   "cards": 0
-  },
   {
    "id": "2026-12-01-d04",
    "title": "단보 제4보 「남은 술은 며칠까지인가」",
@@ -32,13 +25,14 @@
    "cards": 8
   }
  ],
- "posted_count": 39,
+ "posted_count": 40,
  "last_posted": {
-  "media_id": "17906300898609268",
-  "permalink": "https://www.instagram.com/p/DgU2XASlWC1/",
-  "cards": 10,
-  "published_at": "2026-11-29T12:39:19Z",
-  "id": "2026-11-29-w04"
+  "media_id": "17919536043514229",
+  "permalink": "https://www.instagram.com/reel/DgX8Q-8hviZ/",
+  "type": "reel",
+  "video": "reel.mp4",
+  "published_at": "2026-11-30T17:29:01Z",
+  "id": "2026-11-30-reel-h31"
  },
- "note": "시간대 대기 (현재 23시 · 창 18-23시)"
+ "note": "성공 1 / 실패 0"
 }
