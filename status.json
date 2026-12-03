@@ -1,15 +1,8 @@
 {
- "checked_at": "2026-12-03T05:39:28Z",
+ "checked_at": "2026-12-03T09:28:58Z",
  "today_kst": "2026-12-03",
- "pending_count": 4,
+ "pending_count": 3,
  "pending": [
-  {
-   "id": "2026-12-03-h28",
-   "title": "본지 제28호 「와인을 데워 마신 내력」",
-   "publish_on": "2026-12-03",
-   "type": "carousel",
-   "cards": 8
-  },
   {
    "id": "2026-12-04-reel-h30",
    "title": "릴스 제9호 · 본지 제30호 「왜 750밀리리터인가」",
@@ -32,13 +25,13 @@
    "cards": 9
   }
  ],
- "posted_count": 43,
+ "posted_count": 44,
  "last_posted": {
-  "media_id": "17921213736550672",
-  "permalink": "https://www.instagram.com/p/DgeIf90G1Xk/",
-  "cards": 5,
-  "published_at": "2026-12-03T03:10:56Z",
-  "id": "2026-12-02-t04"
+  "media_id": "18123636202754963",
+  "permalink": "https://www.instagram.com/p/DgezwYAGzTA/",
+  "cards": 8,
+  "published_at": "2026-12-03T09:28:58Z",
+  "id": "2026-12-03-h28"
  },
- "note": "간격 대기 (2.5/4시간)"
+ "note": "성공 1 / 실패 0"
 }
