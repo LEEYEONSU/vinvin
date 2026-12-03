@@ -1,15 +1,8 @@
 {
- "checked_at": "2026-12-02T09:30:15Z",
- "today_kst": "2026-12-02",
+ "checked_at": "2026-12-03T03:10:56Z",
+ "today_kst": "2026-12-03",
  "pending_count": 4,
  "pending": [
-  {
-   "id": "2026-12-02-t04",
-   "title": "용어판 제4회 「Sommelier(소믈리에)」",
-   "publish_on": "2026-12-02",
-   "type": "carousel",
-   "cards": 5
-  },
   {
    "id": "2026-12-03-h28",
    "title": "본지 제28호 「와인을 데워 마신 내력」",
@@ -30,16 +23,22 @@
    "publish_on": "2026-12-05",
    "type": "carousel",
    "cards": 6
+  },
+  {
+   "id": "2026-12-06-w05",
+   "title": "주보 제5호 「활동사진 셋과 데운 술」",
+   "publish_on": "2026-12-06",
+   "type": "carousel",
+   "cards": 9
   }
  ],
- "posted_count": 42,
+ "posted_count": 43,
  "last_posted": {
-  "media_id": "18122334740092046",
-  "permalink": "https://www.instagram.com/reel/DgbbirPJ2i9/",
-  "type": "reel",
-  "video": "reel.mp4",
-  "published_at": "2026-12-02T02:00:07Z",
-  "id": "2026-12-02-reel-g16"
+  "media_id": "17921213736550672",
+  "permalink": "https://www.instagram.com/p/DgeIf90G1Xk/",
+  "cards": 5,
+  "published_at": "2026-12-03T03:10:56Z",
+  "id": "2026-12-02-t04"
  },
- "note": "오늘 발행 완료: 2026-12-02-reel-g16"
+ "note": "성공 1 / 실패 0"
 }
