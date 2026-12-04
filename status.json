@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-03T13:54:16Z",
- "today_kst": "2026-12-03",
- "pending_count": 3,
+ "checked_at": "2026-12-04T04:50:13Z",
+ "today_kst": "2026-12-04",
+ "pending_count": 4,
  "pending": [
   {
    "id": "2026-12-04-reel-h30",
@@ -23,6 +23,13 @@
    "publish_on": "2026-12-06",
    "type": "carousel",
    "cards": 9
+  },
+  {
+   "id": "2026-12-07-h32",
+   "title": "본지 제32호 「실온」이라는 거짓말",
+   "publish_on": "2026-12-07",
+   "type": "carousel",
+   "cards": 8
   }
  ],
  "posted_count": 44,
@@ -33,5 +40,5 @@
   "published_at": "2026-12-03T09:28:58Z",
   "id": "2026-12-03-h28"
  },
- "note": "오늘 차례인 것이 없음"
+ "note": "시간대 대기 (현재 13시 · 창 18-23시)"
 }
