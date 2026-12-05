@@ -1,15 +1,8 @@
 {
- "checked_at": "2026-12-04T19:55:15Z",
+ "checked_at": "2026-12-05T12:39:19Z",
  "today_kst": "2026-12-05",
  "pending_count": 3,
  "pending": [
-  {
-   "id": "2026-12-05-r07",
-   "title": "독자란 제7회 「숫자만 보고 어느 편인지」",
-   "publish_on": "2026-12-05",
-   "type": "carousel",
-   "cards": 6
-  },
   {
    "id": "2026-12-06-w05",
    "title": "주보 제5호 「활동사진 셋과 데운 술」",
@@ -23,16 +16,22 @@
    "publish_on": "2026-12-07",
    "type": "carousel",
    "cards": 8
+  },
+  {
+   "id": "2026-12-08-d05",
+   "title": "단보 제5보 「왜 다리를 잡고 드나」",
+   "publish_on": "2026-12-08",
+   "type": "carousel",
+   "cards": 4
   }
  ],
- "posted_count": 45,
+ "posted_count": 46,
  "last_posted": {
-  "media_id": "18136373767665890",
-  "permalink": "https://www.instagram.com/reel/DgiIV9hhRHG/",
-  "type": "reel",
-  "video": "reel.mp4",
-  "published_at": "2026-12-04T16:26:59Z",
-  "id": "2026-12-04-reel-h30"
+  "media_id": "18148973827587605",
+  "permalink": "https://www.instagram.com/p/DgkTIVtG9Sq/",
+  "cards": 6,
+  "published_at": "2026-12-05T12:39:19Z",
+  "id": "2026-12-05-r07"
  },
- "note": "간격 대기 (3.5/4시간)"
+ "note": "성공 1 / 실패 0"
 }
