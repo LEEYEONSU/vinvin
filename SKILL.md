@@ -59,7 +59,7 @@ posted/           result.json 에 게시물 주소 · status.json 에 매 실행
 
 ```
 kit/vino.py  kit/art.py  kit/comic.py  kit/gallo.py
-kit/render_any.py  kit/measure.py  kit/mk_reel2.py  kit/mk_music.py  kit/bootstrap_fonts.sh
+kit/render_any.py  kit/measure.py  kit/lint_text.py  kit/mk_reel2.py  kit/mk_music.py  kit/bootstrap_fonts.sh
 ```
 
 받은 파일을 작업 폴더로 옮긴다(`kit/` 접두사 없이 평평하게). `art`·`comic`은 `vino`를, `comic`은 `gallo`도 import 한다. 실행은 `python3 스크립트.py` 로 한다 — `python3 -I` 는 같은 폴더의 모듈을 못 찾는다.
@@ -125,6 +125,7 @@ bash bootstrap_fonts.sh /home/claude/work     # brandfonts/ 에 woff2 6개
 - **표지색**: 격자는 최신이 좌상단·가로 3칸. `posts` 최근 9편 `coverHex`를 읽어 가로 한 줄에 같은 계열 두 번 금지, 위아래(3칸 차이)도 피한다. 크림은 쉼표로만. `coverHex`·`coverName` 기록.
 - **상품란 값**: 숫자 금액 금지.
 - **말투**: 1900년대 신문 문체. 이모지 없음, 느낌표 아낌.
+- **독자에게 보이는 글에는 제작 과정을 쓰지 않는다.** 카드와 캡션은 독자에게 하는 말이다. 「적지 않은 것」·「확인되지 않아 뺐다」·「출처가 어긋나」·「원문에 보충 필요」·「보수적으로」·「새로 조사한 것은 없다」·「발행이 막혀」·「밀린 편」·「시간대」 같은 검증 메모·편집 사정·발행 사정은 **한 줄도 싣지 않는다.** 그런 메모는 작업대 `posts/<id>.note` 에만 남긴다. 사고(社告)는 다음 호 예고·출처·참여 안내만 — 「적지 못한 것들」을 사고로 삼지 않는다. (2026-12-07 본지 제32호 8면이 그렇게 나가 독자에게 「LLM 세션 리셋하셔야 할 것 같아요」라는 댓글을 받았다.) 출처는 이름만 한 줄로 적고, 출처에 무엇이 없었는지는 적지 않는다.
 
 ---
 
@@ -135,7 +136,10 @@ python3 measure.py <만든.html> <카드id들,쉼표>      # --- problems: 0 이
 OUTDIR=<출력> python3 render_any.py <html> <접두사> <시트.png> <id들>
 grep -o 'vino\.et\.vin' *.html | wc -l                 # 0
 grep -oE '[가-힣]+\(<span class="lat"' *.html | wc -l  # 0 (표기 뒤집힘)
+python3 lint_text.py <만든.html> <post.json>            # --- leaks: 0 이어야 한다 (제작 메모 새어 나감 검사, kit/lint_text.py)
 ```
+
+`lint_text.py` 가 한 줄이라도 잡으면 그 문장을 **독자에게 하는 말로 고치거나 지운다** — 잡힌 말을 다른 말로 바꿔 넘기지 않는다. 릴스는 장면 글(HTML)과 캡션을 같은 검사에 넣는다.
 
 `OVER +N`이면 글자·여백·SVG 높이를 줄인다. 밑이 100px 넘게 비면 내용을 더한다. 컨택트 시트를 **Read 로 직접 본다**: 글자 겹침, 꼬리 잘림, 풍선 겹침, 표지색 충돌, 어두운 표지의 흰 네모 그림.
 
@@ -170,7 +174,7 @@ mkdir -p queue/<publish_on>-<약칭>        # 예: queue/2026-11-02-t02/  릴스
 ./tools/pushq2.sh                         # 「올렸습니다」면 성공. Claude 셸에서는 403 이 정상 — 그러면 묶음을 queue/ 에 둔 채 다음으로 간다(맥의 launchd 가 20분 안에 올린다)
 ```
 
-`pushq2.sh` 는 올린 묶음을 작업본의 `queue/_pushed/` 로 옮겨 둔다. `device_request_delete_permission` 은 부르지 않는다. 파일 전달은 zip 하나로 `device_commit_files`(스테이징 경로는 `/mnt/user-data/outputs/` 아래) 한 뒤 푸는 것이 빠르다.
+`pushq2.sh` 는 올린 묶음을 작업본의 `queue/_pushed/` 로 옮겨 둔다. 이미 올라간 묶음을 고쳐야 하면(발행 전) 같은 이름의 폴더를 다시 넣고 그 안에 빈 파일 `_update` 를 두면 덮어쓴다 — 발행된 뒤(posted/)에는 늦은 것이다. `device_request_delete_permission` 은 부르지 않는다. 파일 전달은 zip 하나로 `device_commit_files`(스테이징 경로는 `/mnt/user-data/outputs/` 아래) 한 뒤 푸는 것이 빠르다.
 
 **③ push 가 403 이면** — 정상이다. 묶음은 맥 `queue/` 에 그대로 두고 `posts/<id>` 를 `status:"queued"` 로 기록한다(맥의 자동 올리기가 20분 안에 올린다). 답변에 「맥이 올립니다 — 20분 안에」라고만 적고 **둘째 편(버퍼)도 그대로 이어서 만든다.** 발행일 계산은 저장소 `status.json` 만 믿지 말고 **맥 `queue/` 에 있는 묶음까지 차 있는 날로 센다.**
 
