@@ -1,15 +1,8 @@
 {
- "checked_at": "2026-12-10T01:46:53Z",
- "today_kst": "2026-12-10",
+ "checked_at": "2026-12-10T18:58:23Z",
+ "today_kst": "2026-12-11",
  "pending_count": 3,
  "pending": [
-  {
-   "id": "2026-12-10-g17",
-   "title": "만화 제17화 「값이 맛을 바꾸는가」",
-   "publish_on": "2026-12-10",
-   "type": "carousel",
-   "cards": 10
-  },
   {
    "id": "2026-12-11-s10",
    "title": "상품란 제10회 「굴 한 접시 앞에서」",
@@ -23,16 +16,22 @@
    "publish_on": "2026-12-12",
    "type": "carousel",
    "cards": 6
+  },
+  {
+   "id": "2026-12-13-w06",
+   "title": "주보 제6호 「혀 밖에서 맛을 바꾼 것들」",
+   "publish_on": "2026-12-13",
+   "type": "carousel",
+   "cards": 8
   }
  ],
- "posted_count": 50,
+ "posted_count": 51,
  "last_posted": {
-  "media_id": "18136334857694946",
-  "permalink": "https://www.instagram.com/reel/DgvG5ySPnkP/",
-  "type": "reel",
-  "video": "reel.mp4",
-  "published_at": "2026-12-09T17:24:32Z",
-  "id": "2026-12-09-reel-t04"
+  "media_id": "17997480528061822",
+  "permalink": "https://www.instagram.com/p/Dgx2e4nm46w/",
+  "cards": 10,
+  "published_at": "2026-12-10T18:58:23Z",
+  "id": "2026-12-10-g17"
  },
- "note": "시간대 대기 (현재 10시 · 창 18-23시)"
+ "note": "성공 1 / 실패 0"
 }
