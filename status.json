@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-10T21:25:18Z",
+ "checked_at": "2026-12-11T00:44:05Z",
  "today_kst": "2026-12-11",
- "pending_count": 3,
+ "pending_count": 4,
  "pending": [
   {
    "id": "2026-12-11-s10",
@@ -23,6 +23,13 @@
    "publish_on": "2026-12-13",
    "type": "carousel",
    "cards": 8
+  },
+  {
+   "id": "2026-12-14-reel-g17",
+   "title": "릴스 · 만화 제17화 「값이 맛을 바꾸는가」",
+   "publish_on": "2026-12-14",
+   "type": "reel",
+   "cards": 0
   }
  ],
  "posted_count": 51,
@@ -33,5 +40,5 @@
   "published_at": "2026-12-10T18:58:23Z",
   "id": "2026-12-10-g17"
  },
- "note": "간격 대기 (2.4/4시간)"
+ "note": "시간대 대기 (현재 9시 · 창 18-23시)"
 }
