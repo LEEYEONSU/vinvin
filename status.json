@@ -1,15 +1,8 @@
 {
- "checked_at": "2026-12-11T04:47:57Z",
- "today_kst": "2026-12-11",
- "pending_count": 4,
+ "checked_at": "2026-12-11T20:09:32Z",
+ "today_kst": "2026-12-12",
+ "pending_count": 3,
  "pending": [
-  {
-   "id": "2026-12-11-s10",
-   "title": "상품란 제10회 「굴 한 접시 앞에서」",
-   "publish_on": "2026-12-11",
-   "type": "carousel",
-   "cards": 8
-  },
   {
    "id": "2026-12-12-r08",
    "title": "독자란 제8회 「이 그림은 어느 편의 것인가」",
@@ -32,13 +25,13 @@
    "cards": 0
   }
  ],
- "posted_count": 51,
+ "posted_count": 52,
  "last_posted": {
-  "media_id": "17997480528061822",
-  "permalink": "https://www.instagram.com/p/Dgx2e4nm46w/",
-  "cards": 10,
-  "published_at": "2026-12-10T18:58:23Z",
-  "id": "2026-12-10-g17"
+  "media_id": "18090738851686617",
+  "permalink": "https://www.instagram.com/p/Dg0ja_sFCBq/",
+  "cards": 8,
+  "published_at": "2026-12-11T20:09:32Z",
+  "id": "2026-12-11-s10"
  },
- "note": "시간대 대기 (현재 13시 · 창 18-23시)"
+ "note": "성공 1 / 실패 0"
 }
