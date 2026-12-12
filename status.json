@@ -1,15 +1,8 @@
 {
- "checked_at": "2026-12-12T04:32:41Z",
- "today_kst": "2026-12-12",
- "pending_count": 4,
+ "checked_at": "2026-12-12T18:58:26Z",
+ "today_kst": "2026-12-13",
+ "pending_count": 3,
  "pending": [
-  {
-   "id": "2026-12-12-r08",
-   "title": "독자란 제8회 「이 그림은 어느 편의 것인가」",
-   "publish_on": "2026-12-12",
-   "type": "carousel",
-   "cards": 6
-  },
   {
    "id": "2026-12-13-w06",
    "title": "주보 제6호 「혀 밖에서 맛을 바꾼 것들」",
@@ -32,13 +25,13 @@
    "cards": 4
   }
  ],
- "posted_count": 52,
+ "posted_count": 53,
  "last_posted": {
-  "media_id": "18090738851686617",
-  "permalink": "https://www.instagram.com/p/Dg0ja_sFCBq/",
-  "cards": 8,
-  "published_at": "2026-12-11T20:09:32Z",
-  "id": "2026-12-11-s10"
+  "media_id": "18124347997766323",
+  "permalink": "https://www.instagram.com/p/Dg3AEr_maRa/",
+  "cards": 6,
+  "published_at": "2026-12-12T18:58:26Z",
+  "id": "2026-12-12-r08"
  },
- "note": "시간대 대기 (현재 13시 · 창 18-23시)"
+ "note": "성공 1 / 실패 0"
 }
