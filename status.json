@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-11T22:27:27Z",
+ "checked_at": "2026-12-12T00:50:48Z",
  "today_kst": "2026-12-12",
- "pending_count": 3,
+ "pending_count": 4,
  "pending": [
   {
    "id": "2026-12-12-r08",
@@ -23,6 +23,13 @@
    "publish_on": "2026-12-14",
    "type": "reel",
    "cards": 0
+  },
+  {
+   "id": "2026-12-15-d06",
+   "title": "단보 제6보 「라벨의 숫자 읽기」",
+   "publish_on": "2026-12-15",
+   "type": "carousel",
+   "cards": 4
   }
  ],
  "posted_count": 52,
@@ -33,5 +40,5 @@
   "published_at": "2026-12-11T20:09:32Z",
   "id": "2026-12-11-s10"
  },
- "note": "간격 대기 (2.3/4시간)"
+ "note": "시간대 대기 (현재 9시 · 창 18-23시)"
 }
