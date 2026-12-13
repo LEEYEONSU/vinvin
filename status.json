@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-12T23:23:49Z",
+ "checked_at": "2026-12-13T01:37:01Z",
  "today_kst": "2026-12-13",
- "pending_count": 3,
+ "pending_count": 4,
  "pending": [
   {
    "id": "2026-12-13-w06",
@@ -23,6 +23,13 @@
    "publish_on": "2026-12-15",
    "type": "carousel",
    "cards": 4
+  },
+  {
+   "id": "2026-12-16-t05",
+   "title": "용어판 제5회 「Sur lie(쉬르 리)」",
+   "publish_on": "2026-12-16",
+   "type": "carousel",
+   "cards": 0
   }
  ],
  "posted_count": 53,
@@ -33,5 +40,5 @@
   "published_at": "2026-12-12T18:58:26Z",
   "id": "2026-12-12-r08"
  },
- "note": "시간대 대기 (현재 8시 · 창 18-23시)"
+ "note": "시간대 대기 (현재 10시 · 창 18-23시)"
 }
