@@ -1,15 +1,8 @@
 {
- "checked_at": "2026-12-13T03:20:45Z",
- "today_kst": "2026-12-13",
- "pending_count": 4,
+ "checked_at": "2026-12-13T18:30:55Z",
+ "today_kst": "2026-12-14",
+ "pending_count": 3,
  "pending": [
-  {
-   "id": "2026-12-13-w06",
-   "title": "주보 제6호 「혀 밖에서 맛을 바꾼 것들」",
-   "publish_on": "2026-12-13",
-   "type": "carousel",
-   "cards": 8
-  },
   {
    "id": "2026-12-14-reel-g17",
    "title": "릴스 · 만화 제17화 「값이 맛을 바꾸는가」",
@@ -32,13 +25,13 @@
    "cards": 0
   }
  ],
- "posted_count": 53,
+ "posted_count": 54,
  "last_posted": {
-  "media_id": "18124347997766323",
-  "permalink": "https://www.instagram.com/p/Dg3AEr_maRa/",
-  "cards": 6,
-  "published_at": "2026-12-12T18:58:26Z",
-  "id": "2026-12-12-r08"
+  "media_id": "18143449330654128",
+  "permalink": "https://www.instagram.com/p/Dg5hufGlI_0/",
+  "cards": 8,
+  "published_at": "2026-12-13T18:30:55Z",
+  "id": "2026-12-13-w06"
  },
- "note": "시간대 대기 (현재 12시 · 창 18-23시)"
+ "note": "성공 1 / 실패 0"
 }
