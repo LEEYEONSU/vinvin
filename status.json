@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-13T23:11:16Z",
+ "checked_at": "2026-12-14T01:23:55Z",
  "today_kst": "2026-12-14",
- "pending_count": 3,
+ "pending_count": 4,
  "pending": [
   {
    "id": "2026-12-14-reel-g17",
@@ -23,6 +23,13 @@
    "publish_on": "2026-12-16",
    "type": "carousel",
    "cards": 0
+  },
+  {
+   "id": "2026-12-17-g18",
+   "title": "만화 제18화 「담 하나를 두고」",
+   "publish_on": "2026-12-17",
+   "type": "carousel",
+   "cards": 0
   }
  ],
  "posted_count": 54,
@@ -33,5 +40,5 @@
   "published_at": "2026-12-13T18:30:55Z",
   "id": "2026-12-13-w06"
  },
- "note": "시간대 대기 (현재 8시 · 창 18-23시)"
+ "note": "시간대 대기 (현재 10시 · 창 18-23시)"
 }
