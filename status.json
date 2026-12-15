@@ -1,15 +1,8 @@
 {
- "checked_at": "2026-12-15T08:58:16Z",
- "today_kst": "2026-12-15",
- "pending_count": 4,
+ "checked_at": "2026-12-15T23:52:57Z",
+ "today_kst": "2026-12-16",
+ "pending_count": 3,
  "pending": [
-  {
-   "id": "2026-12-15-d06",
-   "title": "단보 제6보 「라벨의 숫자 읽기」",
-   "publish_on": "2026-12-15",
-   "type": "carousel",
-   "cards": 4
-  },
   {
    "id": "2026-12-16-t05",
    "title": "용어판 제5회 「Sur lie(쉬르 리)」",
@@ -32,14 +25,13 @@
    "cards": 0
   }
  ],
- "posted_count": 55,
+ "posted_count": 56,
  "last_posted": {
-  "media_id": "17972875821231554",
-  "permalink": "https://www.instagram.com/reel/Dg8RDado9zK/",
-  "type": "reel",
-  "video": "reel.mp4",
-  "published_at": "2026-12-14T20:03:18Z",
-  "id": "2026-12-14-reel-g17"
+  "media_id": "18076155539787925",
+  "permalink": "https://www.instagram.com/p/Dg_QKoflel-/",
+  "cards": 4,
+  "published_at": "2026-12-15T23:52:57Z",
+  "id": "2026-12-15-d06"
  },
- "note": "시간대 대기 (현재 17시 · 창 18-23시)"
+ "note": "성공 1 / 실패 0"
 }
