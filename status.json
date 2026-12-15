@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-14T23:31:20Z",
+ "checked_at": "2026-12-15T04:04:36Z",
  "today_kst": "2026-12-15",
- "pending_count": 3,
+ "pending_count": 4,
  "pending": [
   {
    "id": "2026-12-15-d06",
@@ -23,6 +23,13 @@
    "publish_on": "2026-12-17",
    "type": "carousel",
    "cards": 0
+  },
+  {
+   "id": "2026-12-18-reel-s10",
+   "title": "릴스 · 상품란 제10회 「굴 한 접시 앞에서」",
+   "publish_on": "2026-12-18",
+   "type": "reel",
+   "cards": 0
   }
  ],
  "posted_count": 55,
@@ -34,5 +41,5 @@
   "published_at": "2026-12-14T20:03:18Z",
   "id": "2026-12-14-reel-g17"
  },
- "note": "간격 대기 (3.5/4시간)"
+ "note": "시간대 대기 (현재 13시 · 창 18-23시)"
 }
