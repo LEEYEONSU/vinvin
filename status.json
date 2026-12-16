@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-15T23:52:57Z",
+ "checked_at": "2026-12-16T01:36:13Z",
  "today_kst": "2026-12-16",
- "pending_count": 3,
+ "pending_count": 4,
  "pending": [
   {
    "id": "2026-12-16-t05",
@@ -23,6 +23,13 @@
    "publish_on": "2026-12-18",
    "type": "reel",
    "cards": 0
+  },
+  {
+   "id": "2026-12-19-r09",
+   "title": "독자란 제9회 「새해에 읽고 싶은 것」",
+   "publish_on": "2026-12-19",
+   "type": "carousel",
+   "cards": 6
   }
  ],
  "posted_count": 56,
@@ -33,5 +40,5 @@
   "published_at": "2026-12-15T23:52:57Z",
   "id": "2026-12-15-d06"
  },
- "note": "성공 1 / 실패 0"
+ "note": "간격 대기 (1.7/4시간)"
 }
