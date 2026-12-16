@@ -1,15 +1,8 @@
 {
- "checked_at": "2026-12-16T14:53:58Z",
- "today_kst": "2026-12-16",
- "pending_count": 4,
+ "checked_at": "2026-12-16T16:20:40Z",
+ "today_kst": "2026-12-17",
+ "pending_count": 3,
  "pending": [
-  {
-   "id": "2026-12-16-t05",
-   "title": "용어판 제5회 「Sur lie(쉬르 리)」",
-   "publish_on": "2026-12-16",
-   "type": "carousel",
-   "cards": 0
-  },
   {
    "id": "2026-12-17-g18",
    "title": "만화 제18화 「담 하나를 두고」",
@@ -32,13 +25,13 @@
    "cards": 6
   }
  ],
- "posted_count": 56,
+ "posted_count": 57,
  "last_posted": {
-  "media_id": "18076155539787925",
-  "permalink": "https://www.instagram.com/p/Dg_QKoflel-/",
-  "cards": 4,
-  "published_at": "2026-12-15T23:52:57Z",
-  "id": "2026-12-15-d06"
+  "media_id": "17975201445032851",
+  "permalink": "https://www.instagram.com/p/DhBBNH2m2ib/",
+  "cards": 5,
+  "published_at": "2026-12-16T16:20:40Z",
+  "id": "2026-12-16-t05"
  },
- "note": "시간대 대기 (현재 23시 · 창 18-23시)"
+ "note": "성공 1 / 실패 0"
 }
