@@ -1,15 +1,8 @@
 {
- "checked_at": "2026-12-17T17:21:05Z",
+ "checked_at": "2026-12-18T10:05:46Z",
  "today_kst": "2026-12-18",
  "pending_count": 3,
  "pending": [
-  {
-   "id": "2026-12-18-reel-s10",
-   "title": "릴스 · 상품란 제10회 「굴 한 접시 앞에서」",
-   "publish_on": "2026-12-18",
-   "type": "reel",
-   "cards": 0
-  },
   {
    "id": "2026-12-19-r09",
    "title": "독자란 제9회 「새해에 읽고 싶은 것」",
@@ -23,15 +16,23 @@
    "publish_on": "2026-12-20",
    "type": "carousel",
    "cards": 8
+  },
+  {
+   "id": "2026-12-21-h33",
+   "title": "본지 제33호 「수도원이 밭을 나눈 이유」",
+   "publish_on": "2026-12-21",
+   "type": "carousel",
+   "cards": 8
   }
  ],
- "posted_count": 58,
+ "posted_count": 59,
  "last_posted": {
-  "media_id": "18111851570346392",
-  "permalink": "https://www.instagram.com/p/DhC-pPxG36E/",
-  "cards": 10,
-  "published_at": "2026-12-17T10:36:47Z",
-  "id": "2026-12-17-g18"
+  "media_id": "18114649454185067",
+  "permalink": "https://www.instagram.com/reel/DhFf2fUogI8/",
+  "type": "reel",
+  "video": "reel.mp4",
+  "published_at": "2026-12-18T10:05:46Z",
+  "id": "2026-12-18-reel-s10"
  },
- "note": "시간대 대기 (현재 2시 · 창 18-23시)"
+ "note": "성공 1 / 실패 0"
 }
