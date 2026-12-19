@@ -1,7 +1,7 @@
 {
- "started_at": "2026-12-19T15:13:30Z",
- "started_at_kst": "2026-12-20 00:13",
+ "started_at": "2026-12-19T16:04:21Z",
+ "started_at_kst": "2026-12-20 01:04",
  "event": "schedule",
- "sha": "ccd50d45",
- "run": "308"
+ "sha": "429dc102",
+ "run": "309"
 }
