@@ -1,15 +1,8 @@
 {
- "checked_at": "2026-12-18T16:57:01Z",
+ "checked_at": "2026-12-19T09:40:27Z",
  "today_kst": "2026-12-19",
  "pending_count": 3,
  "pending": [
-  {
-   "id": "2026-12-19-r09",
-   "title": "독자란 제9회 「새해에 읽고 싶은 것」",
-   "publish_on": "2026-12-19",
-   "type": "carousel",
-   "cards": 6
-  },
   {
    "id": "2026-12-20-w07",
    "title": "주보 제7호 「값표에서 담까지」",
@@ -23,16 +16,22 @@
    "publish_on": "2026-12-21",
    "type": "carousel",
    "cards": 8
+  },
+  {
+   "id": "2026-12-22-reel-t05",
+   "title": "릴스 제14호 — 용어판 제5회 「Sur lie(쉬르 리)」",
+   "publish_on": "2026-12-22",
+   "type": "reel",
+   "cards": 0
   }
  ],
- "posted_count": 59,
+ "posted_count": 60,
  "last_posted": {
-  "media_id": "18114649454185067",
-  "permalink": "https://www.instagram.com/reel/DhFf2fUogI8/",
-  "type": "reel",
-  "video": "reel.mp4",
-  "published_at": "2026-12-18T10:05:46Z",
-  "id": "2026-12-18-reel-s10"
+  "media_id": "18135062758770221",
+  "permalink": "https://www.instagram.com/p/DhIByO2IFX1/",
+  "cards": 6,
+  "published_at": "2026-12-19T09:40:27Z",
+  "id": "2026-12-19-r09"
  },
- "note": "시간대 대기 (현재 1시 · 창 18-23시)"
+ "note": "성공 1 / 실패 0"
 }
