@@ -1,15 +1,8 @@
 {
- "checked_at": "2026-12-19T16:04:21Z",
+ "checked_at": "2026-12-20T09:46:16Z",
  "today_kst": "2026-12-20",
  "pending_count": 3,
  "pending": [
-  {
-   "id": "2026-12-20-w07",
-   "title": "주보 제7호 「값표에서 담까지」",
-   "publish_on": "2026-12-20",
-   "type": "carousel",
-   "cards": 8
-  },
   {
    "id": "2026-12-21-h33",
    "title": "본지 제33호 「수도원이 밭을 나눈 이유」",
@@ -23,15 +16,22 @@
    "publish_on": "2026-12-22",
    "type": "reel",
    "cards": 0
+  },
+  {
+   "id": "2026-12-23-t06",
+   "title": "용어판 제6회 「Vieilles Vignes(비에이유 비뉴)」",
+   "publish_on": "2026-12-23",
+   "type": "carousel",
+   "cards": 0
   }
  ],
- "posted_count": 60,
+ "posted_count": 61,
  "last_posted": {
-  "media_id": "18135062758770221",
-  "permalink": "https://www.instagram.com/p/DhIByO2IFX1/",
-  "cards": 6,
-  "published_at": "2026-12-19T09:40:27Z",
-  "id": "2026-12-19-r09"
+  "media_id": "18448774060176574",
+  "permalink": "https://www.instagram.com/p/DhKnP4llZTS/",
+  "cards": 8,
+  "published_at": "2026-12-20T09:46:16Z",
+  "id": "2026-12-20-w07"
  },
- "note": "시간대 대기 (현재 1시 · 창 18-23시)"
+ "note": "성공 1 / 실패 0"
 }
