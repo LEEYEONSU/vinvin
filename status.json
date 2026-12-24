@@ -1,37 +1,37 @@
 {
- "checked_at": "2026-12-20T16:21:51Z",
- "today_kst": "2026-12-21",
+ "checked_at": "2026-12-24T10:56:36Z",
+ "today_kst": "2026-12-24",
  "pending_count": 3,
  "pending": [
   {
-   "id": "2026-12-21-h33",
-   "title": "본지 제33호 「수도원이 밭을 나눈 이유」",
-   "publish_on": "2026-12-21",
+   "id": "2026-12-25-s11",
+   "title": "상품란 제11회 「새해 첫 병」",
+   "publish_on": "2026-12-25",
    "type": "carousel",
-   "cards": 8
+   "cards": 0
   },
   {
-   "id": "2026-12-22-reel-t05",
-   "title": "릴스 제14호 — 용어판 제5회 「Sur lie(쉬르 리)」",
-   "publish_on": "2026-12-22",
+   "id": "2026-12-26-reel-h33",
+   "title": "릴스 제15호 — 본지 제33호 「수도원이 밭을 나눈 이유」",
+   "publish_on": "2026-12-26",
    "type": "reel",
    "cards": 0
   },
   {
-   "id": "2026-12-23-t06",
-   "title": "용어판 제6회 「Vieilles Vignes(비에이유 비뉴)」",
-   "publish_on": "2026-12-23",
+   "id": "2026-12-27-w08",
+   "title": "주보 제8호 「금에서 첫 병까지」",
+   "publish_on": "2026-12-27",
    "type": "carousel",
-   "cards": 0
+   "cards": 8
   }
  ],
- "posted_count": 61,
+ "posted_count": 64,
  "last_posted": {
-  "media_id": "18448774060176574",
-  "permalink": "https://www.instagram.com/p/DhKnP4llZTS/",
-  "cards": 8,
-  "published_at": "2026-12-20T09:46:16Z",
-  "id": "2026-12-20-w07"
+  "media_id": "17921667678514819",
+  "permalink": "https://www.instagram.com/p/DhSdwQYlnUW/",
+  "cards": 5,
+  "published_at": "2026-12-23T10:57:13Z",
+  "id": "2026-12-23-t06"
  },
- "note": "시간대 대기 (현재 1시 · 창 18-23시)"
+ "note": "성공 0 / 실패 1"
 }
