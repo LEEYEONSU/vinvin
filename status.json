@@ -1,15 +1,8 @@
 {
- "checked_at": "2026-12-24T17:57:07Z",
+ "checked_at": "2026-12-25T11:08:05Z",
  "today_kst": "2026-12-25",
- "pending_count": 3,
+ "pending_count": 2,
  "pending": [
-  {
-   "id": "2026-12-25-s11",
-   "title": "상품란 제11회 「새해 첫 병」",
-   "publish_on": "2026-12-25",
-   "type": "carousel",
-   "cards": 0
-  },
   {
    "id": "2026-12-26-reel-h33",
    "title": "릴스 제15호 — 본지 제33호 「수도원이 밭을 나눈 이유」",
@@ -25,13 +18,13 @@
    "cards": 8
   }
  ],
- "posted_count": 64,
+ "posted_count": 65,
  "last_posted": {
-  "media_id": "17921667678514819",
-  "permalink": "https://www.instagram.com/p/DhSdwQYlnUW/",
-  "cards": 5,
-  "published_at": "2026-12-23T10:57:13Z",
-  "id": "2026-12-23-t06"
+  "media_id": "18121179350122350",
+  "permalink": "https://www.instagram.com/p/DhXomB5jtjm/",
+  "cards": 8,
+  "published_at": "2026-12-25T11:08:05Z",
+  "id": "2026-12-25-s11"
  },
- "note": "시간대 대기 (현재 2시 · 창 18-23시)"
+ "note": "성공 1 / 실패 0"
 }
