@@ -1,30 +1,38 @@
 {
- "checked_at": "2026-12-25T17:57:23Z",
+ "checked_at": "2026-12-26T10:39:08Z",
  "today_kst": "2026-12-26",
- "pending_count": 2,
+ "pending_count": 3,
  "pending": [
-  {
-   "id": "2026-12-26-reel-h33",
-   "title": "릴스 제15호 — 본지 제33호 「수도원이 밭을 나눈 이유」",
-   "publish_on": "2026-12-26",
-   "type": "reel",
-   "cards": 0
-  },
   {
    "id": "2026-12-27-w08",
    "title": "주보 제8호 「금에서 첫 병까지」",
    "publish_on": "2026-12-27",
    "type": "carousel",
    "cards": 8
+  },
+  {
+   "id": "2026-12-28-h34",
+   "title": "본지 제34호 「Terroir(테루아)가 설명하는 것과 설명하지 못하는 것」",
+   "publish_on": "2026-12-28",
+   "type": "carousel",
+   "cards": 8
+  },
+  {
+   "id": "2026-12-29-d07",
+   "title": "단보 제7보 「와인을 흔드는 이유」",
+   "publish_on": "2026-12-29",
+   "type": "carousel",
+   "cards": 4
   }
  ],
- "posted_count": 65,
+ "posted_count": 66,
  "last_posted": {
-  "media_id": "18121179350122350",
-  "permalink": "https://www.instagram.com/p/DhXomB5jtjm/",
-  "cards": 8,
-  "published_at": "2026-12-25T11:08:05Z",
-  "id": "2026-12-25-s11"
+  "media_id": "18105702752451110",
+  "permalink": "https://www.instagram.com/reel/DhaKBS0pmJ3/",
+  "type": "reel",
+  "video": "reel.mp4",
+  "published_at": "2026-12-26T10:39:07Z",
+  "id": "2026-12-26-reel-h33"
  },
- "note": "시간대 대기 (현재 2시 · 창 18-23시)"
+ "note": "성공 1 / 실패 0"
 }
