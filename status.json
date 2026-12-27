@@ -1,15 +1,8 @@
 {
- "checked_at": "2026-12-26T16:59:24Z",
+ "checked_at": "2026-12-27T10:44:50Z",
  "today_kst": "2026-12-27",
  "pending_count": 3,
  "pending": [
-  {
-   "id": "2026-12-27-w08",
-   "title": "주보 제8호 「금에서 첫 병까지」",
-   "publish_on": "2026-12-27",
-   "type": "carousel",
-   "cards": 8
-  },
   {
    "id": "2026-12-28-h34",
    "title": "본지 제34호 「Terroir(테루아)가 설명하는 것과 설명하지 못하는 것」",
@@ -23,16 +16,22 @@
    "publish_on": "2026-12-29",
    "type": "carousel",
    "cards": 4
+  },
+  {
+   "id": "2026-12-30-reel-d06",
+   "title": "릴스 제16호 — 단보 제6보 「라벨의 숫자 읽기」",
+   "publish_on": "2026-12-30",
+   "type": "reel",
+   "cards": 0
   }
  ],
- "posted_count": 66,
+ "posted_count": 67,
  "last_posted": {
-  "media_id": "18105702752451110",
-  "permalink": "https://www.instagram.com/reel/DhaKBS0pmJ3/",
-  "type": "reel",
-  "video": "reel.mp4",
-  "published_at": "2026-12-26T10:39:07Z",
-  "id": "2026-12-26-reel-h33"
+  "media_id": "18102464417672195",
+  "permalink": "https://www.instagram.com/p/Dhcvg9XnInE/",
+  "cards": 8,
+  "published_at": "2026-12-27T10:44:50Z",
+  "id": "2026-12-27-w08"
  },
- "note": "시간대 대기 (현재 1시 · 창 18-23시)"
+ "note": "성공 1 / 실패 0"
 }
