@@ -1,15 +1,8 @@
 {
- "checked_at": "2026-12-27T17:31:42Z",
+ "checked_at": "2026-12-28T12:30:48Z",
  "today_kst": "2026-12-28",
  "pending_count": 3,
  "pending": [
-  {
-   "id": "2026-12-28-h34",
-   "title": "본지 제34호 「Terroir(테루아)가 설명하는 것과 설명하지 못하는 것」",
-   "publish_on": "2026-12-28",
-   "type": "carousel",
-   "cards": 8
-  },
   {
    "id": "2026-12-29-d07",
    "title": "단보 제7보 「와인을 흔드는 이유」",
@@ -23,15 +16,22 @@
    "publish_on": "2026-12-30",
    "type": "reel",
    "cards": 0
+  },
+  {
+   "id": "2026-12-31-g20",
+   "title": "연재만화 제20화 「흙을 파 보았다」",
+   "publish_on": "2026-12-31",
+   "type": "carousel",
+   "cards": 10
   }
  ],
- "posted_count": 67,
+ "posted_count": 68,
  "last_posted": {
-  "media_id": "18102464417672195",
-  "permalink": "https://www.instagram.com/p/Dhcvg9XnInE/",
+  "media_id": "18101368514682577",
+  "permalink": "https://www.instagram.com/p/DhfgbsvpNPS/",
   "cards": 8,
-  "published_at": "2026-12-27T10:44:50Z",
-  "id": "2026-12-27-w08"
+  "published_at": "2026-12-28T12:30:48Z",
+  "id": "2026-12-28-h34"
  },
- "note": "시간대 대기 (현재 2시 · 창 18-23시)"
+ "note": "성공 1 / 실패 0"
 }
