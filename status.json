@@ -1,15 +1,8 @@
 {
- "checked_at": "2026-12-29T19:14:00Z",
+ "checked_at": "2026-12-30T11:17:20Z",
  "today_kst": "2026-12-30",
  "pending_count": 3,
  "pending": [
-  {
-   "id": "2026-12-30-reel-d06",
-   "title": "릴스 제16호 — 단보 제6보 「라벨의 숫자 읽기」",
-   "publish_on": "2026-12-30",
-   "type": "reel",
-   "cards": 0
-  },
   {
    "id": "2026-12-31-g20",
    "title": "연재만화 제20화 「흙을 파 보았다」",
@@ -23,15 +16,23 @@
    "publish_on": "2027-01-01",
    "type": "carousel",
    "cards": 0
+  },
+  {
+   "id": "2027-01-02-r10",
+   "title": "독자란 제10회 「짝을 지어 보시오」",
+   "publish_on": "2027-01-02",
+   "type": "carousel",
+   "cards": 0
   }
  ],
- "posted_count": 69,
+ "posted_count": 70,
  "last_posted": {
-  "media_id": "18135451069876363",
-  "permalink": "https://www.instagram.com/p/Dhh_x45ERnM/",
-  "cards": 4,
-  "published_at": "2026-12-29T11:43:09Z",
-  "id": "2026-12-29-d07"
+  "media_id": "18450036742146406",
+  "permalink": "https://www.instagram.com/reel/DhkhknzBdIW/",
+  "type": "reel",
+  "video": "reel.mp4",
+  "published_at": "2026-12-30T11:17:20Z",
+  "id": "2026-12-30-reel-d06"
  },
- "note": "시간대 대기 (현재 4시 · 창 18-23시)"
+ "note": "성공 1 / 실패 0"
 }
