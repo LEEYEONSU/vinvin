@@ -1,15 +1,8 @@
 {
- "checked_at": "2026-12-31T19:04:31Z",
+ "checked_at": "2027-01-01T11:52:51Z",
  "today_kst": "2027-01-01",
- "pending_count": 2,
+ "pending_count": 1,
  "pending": [
-  {
-   "id": "2027-01-01-s12",
-   "title": "상품란 제12회 「치즈 한 접시 앞에서」",
-   "publish_on": "2027-01-01",
-   "type": "carousel",
-   "cards": 0
-  },
   {
    "id": "2027-01-02-r10",
    "title": "독자란 제10회 「짝을 지어 보시오」",
@@ -18,13 +11,13 @@
    "cards": 0
   }
  ],
- "posted_count": 71,
+ "posted_count": 72,
  "last_posted": {
-  "media_id": "18242371732324461",
-  "permalink": "https://www.instagram.com/p/DhnIu99G5ba/",
-  "cards": 10,
-  "published_at": "2026-12-31T11:37:37Z",
-  "id": "2026-12-31-g20"
+  "media_id": "18150530101589717",
+  "permalink": "https://www.instagram.com/p/DhpvRi8lUl7/",
+  "cards": 8,
+  "published_at": "2027-01-01T11:52:51Z",
+  "id": "2027-01-01-s12"
  },
- "note": "시간대 대기 (현재 4시 · 창 18-23시)"
+ "note": "성공 1 / 실패 0"
 }
