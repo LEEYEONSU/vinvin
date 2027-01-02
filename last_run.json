@@ -1,7 +1,7 @@
 {
- "started_at": "2027-01-02T14:50:49Z",
- "started_at_kst": "2027-01-02 23:50",
+ "started_at": "2027-01-02T16:39:33Z",
+ "started_at_kst": "2027-01-03 01:39",
  "event": "schedule",
- "sha": "fd42f90d",
- "run": "377"
+ "sha": "32fa0d4b",
+ "run": "378"
 }
